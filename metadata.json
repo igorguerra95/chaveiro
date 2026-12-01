@@ -1,0 +1,6 @@
+{
+  "name": "Chaveiro",
+  "description": "Atendimento técnico especializado em chaveiro residencial, automotivo e abertura de cofres com chegada rápida e precisão sem danos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
